@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Software+Developer+at+HPlus+Solutions;.NET+%7C+C%23+%7C+SQL+%7C+React;AI%2FML+and+Automation" alt="Software Developer at HPlus Solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Software+Developer+%7C+Quality+Assurance;.NET+%7C+C%23+%7C+SQL+%7C+React;Telerik+and+Crystal+Reporting;Building+reliable%2C+data-driven+solutions" alt="Software Developer | Quality Assurance" />
 </p>
 
 <p align="center">
@@ -12,7 +12,9 @@
 </p>
 
 ## 🚀 About me
-💼 Building internal tools, SQL reports and healthcare automation
+💼 Software Developer | Quality Assurance at HPlus Solutions
+
+🏥 Building internal tools, SQL reports and healthcare automation
 
 📊 Developed 50+ Telerik reports
 
@@ -31,3 +33,5 @@
 ![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
+![Telerik Reporting](https://img.shields.io/badge/Telerik_Reporting-5CE500?style=for-the-badge)
+![Crystal Reports](https://img.shields.io/badge/Crystal_Reports-0078D4?style=for-the-badge)
