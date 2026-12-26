@@ -14,10 +14,6 @@
 ## 🚀 About me
 👨‍💻 I enjoy writing code and turning ideas into working software.
 
-🧮 I'm good at maths and love logical problem-solving.
-
-✈️ I love to travel and explore new places.
-
 🌱 Always a learner, growing with every project.
 
 ## 🛠️ Tech stack
