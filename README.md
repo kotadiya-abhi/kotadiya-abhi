@@ -12,16 +12,13 @@
 </p>
 
 ## 🚀 About me
-💼 Software Developer | Quality Assurance at HPlus Solutions
+👨‍💻 I enjoy writing code and turning ideas into working software.
 
-🏥 Building internal tools, SQL reports and healthcare automation
+🧮 I'm good at maths and love logical problem-solving.
 
-📊 Developed 50+ Telerik reports
+✈️ I love to travel and explore new places.
 
-🤖 Interested in AI/ML
-
-## ⭐ Featured project
-**[SmartDesk](https://github.com/kotadiya-abhi/SmartDesk)**: AI-powered support ticket system ([live demo](https://smartdesk-abhi.runasp.net))
+🌱 Always a learner, growing with every project.
 
 ## 🛠️ Tech stack
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
